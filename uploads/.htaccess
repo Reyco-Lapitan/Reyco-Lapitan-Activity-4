@@ -1,0 +1,4 @@
+# Walang script na pwedeng i-run dito, images lang
+<FilesMatch "\.(php|phtml|php[0-9]|phar)$">
+  Require all denied
+</FilesMatch>

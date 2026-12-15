@@ -1,0 +1,9 @@
+# Uploaded images (nasa local/server lang, hindi sa GitHub)
+uploads/*
+!uploads/.htaccess
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
